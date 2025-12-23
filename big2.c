@@ -12,4 +12,5 @@ void biggest2(void)
         printf("%d is Largest\n", b);
     else
         printf("Both are Equal\n");
+}
 
